@@ -92,5 +92,15 @@ body {
 }
 
 .cart.active {
-  /* right: 0; */
+  right: 0;
+}
+
+/* featured */
+
+#featured {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 40px;
 }
